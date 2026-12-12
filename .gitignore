@@ -1,0 +1,8 @@
+﻿*.csv
+*.csv/
+*.csv.gz
+*.duckdb
+*.duckdb.wal
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
